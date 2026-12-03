@@ -14,15 +14,33 @@ I'm **Gabriele Pappalardo**, **Software Engineer** (or Compiler Engineer) @ <a h
     <li>👾 Strong passion for videogames and home consoles (especially Nintendo :D)</li>
 </ul>
 
+<br clear="both"/>
+
 <table>
-<tr>
-<td><b>Programming</b></td>
-<td><img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg' height='24' style='display:inline-block;'><img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg' height='24' style='display:inline-block;'><img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg' height='24' style='display:inline-block;'><img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg' height='24' style='display:inline-block;'><img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ocaml/ocaml-original.svg' height='24' style='display:inline-block;'><img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg' height='24' style='display:inline-block;'><img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg' height='24' style='display:inline-block;'><img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' height='24' style='display:inline-block;'><img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg' height='24' style='display:inline-block;'></td>
-</tr>
-<tr>
-<td><b>Frameworks/Libraries/Toolchains</b></td>
-<td><img src='https://llvm.org/img/DragonMedium.png' height='24' style='display:inline-block;'><img src='https://dashboard.snapcraft.io/site_media/appmedia/2018/05/icon_QyS3RIm.png' height='24' style='display:inline-block;'><img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg' height='24' style='display:inline-block;'><img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg' height='24' style='display:inline-block;'><img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg' height='24' style='display:inline-block;'></td>
-</tr>
+  <tr>
+    <td width="300"><b>Programming</b></td>
+    <td width="700">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="24" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="24" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="24" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="24" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ocaml/ocaml-original.svg" height="24" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" height="24" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="24" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="24" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="24" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frameworks/Libraries/Toolchains</b></td>
+    <td>
+      <img src="https://llvm.org/img/DragonMedium.png" height="24" />
+      <img src="https://dashboard.snapcraft.io/site_media/appmedia/2018/05/icon_QyS3RIm.png" height="24" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="24" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="24" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="24" />
+    </td>
+  </tr>
 </table>
 
 #### Contacts
